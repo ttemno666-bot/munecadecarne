@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hannigram Terminal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header>
+    <h1>HANNIGRAM // ACCESS RESTRICTED</h1>
+    <p>click to unlock classified entries</p>
+  </header>
+
+  <main class="gallery">
+    <div class="entry">
+      <img src="https://i.pinimg.com/564x/30/95/2c/30952cfc2bbd182878eacbe4e8c5302f.jpg" alt="Case 1">
+      <div class="description">
+        <h2>ENTRY 01</h2>
+        <p>He knew. He always knew. But he let himself fall anyway.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <img src="https://i.pinimg.com/564x/59/e6/2d/59e62d15481b35467e78be22f8233e08.jpg" alt="Case 2">
+      <div class="description">
+        <h2>ENTRY 02</h2>
+        <p>The line between love and hunger blurred too easily. He fed him, and then fed on him.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <img src="https://i.pinimg.com/564x/b1/64/47/b16447c41307f021634760d60e234f98.jpg" alt="Case 3">
+      <div class="description">
+        <h2>ENTRY 03</h2>
+        <p>Will stopped running. He wanted to be caught. He wanted to be consumed.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><span class="glitch">this is my design..</span></p>
+  </footer>
+
+  <script>
+    const entries = document.querySelectorAll('.entry');
+    entries.forEach(entry => {
+      entry.addEventListener('click', () => {
+        entry.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>
